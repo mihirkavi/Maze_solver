@@ -44,7 +44,6 @@ The PID gains (`Kp`, `Ki`, `Kd`) and the base motor speed (`spConst` in `DCMotor
 
 The sketch is a work in progress and I have not re-tested it:
 
-- `Advanced-Line-follower.ino` contains a stray `maze_` token near the top that stops it from compiling until it is fixed or removed.
 - `maze_test.h` is not yet connected to the main loop, and the code does not yet store or replay turns.
 - The sensor error and turn logic is what is implemented. The full maze-solving behaviour described above is the intended design.
 

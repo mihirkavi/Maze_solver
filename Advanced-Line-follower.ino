@@ -14,7 +14,6 @@ bool debug = false;
 bool startDrive = false;
 volatile bool isrInProcess  = false;
 
-maze_
 DCMotors<10,18,19,11,14,15> motors; //enL, L1, L2, enR, R1, R2
 Sensor<2,3,4,5,6> sensors;
 
